@@ -1,6 +1,6 @@
 # Hi, I'm Omar 👋
 
-Cybersecurity analyst based in Northern Virginia (DC metro). I hold a B.S. in Information Technology with a cybersecurity concentration from George Mason University and I'm CompTIA CySA+ certified.
+Data center technician at TikTok and cybersecurity intern based in Northern Virginia (DC metro). George Mason University graduate (B.S. in Information Technology, cybersecurity concentration) and CompTIA CySA+ certified.
 
 ### 🔐 Currently
 - Data Center Technician @ **TikTok**
