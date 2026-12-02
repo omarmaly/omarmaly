@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Omar 👋
 
-<!--
-**omarmaly/omarmaly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity analyst based in Northern Virginia (DC metro). I hold a B.S. in Information Technology with a cybersecurity concentration from George Mason University and I'm CompTIA CySA+ certified.
 
-Here are some ideas to get you started:
+### 🔐 Currently
+- Cybersecurity Analyst Intern @ **TheIncLab** (defense tech)
+- Data Center Technician, keeping production infrastructure running
+- Looking for entry-level cybersecurity roles with federal contractors in the DC/MD/VA area
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛡️ Focus areas
+- Security operations & threat monitoring
+- Vulnerability management
+- Incident response
+- Infrastructure & data center operations
+
+### 🎓 Education & certs
+- **B.S. Information Technology (Cybersecurity)**, George Mason University, 2026
+- **CompTIA CySA+**
+
+### 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Omar%20Aly-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omaralyprofile/)
+[![Email](https://img.shields.io/badge/Email-omarmaly10%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:omarmaly10@gmail.com)
